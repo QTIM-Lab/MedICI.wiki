@@ -21,3 +21,8 @@ Checklist for storage:
 * Containers (create them):
     - public: With access setting "Blob"
     - bundles: With access setting "Private"
+
+### Network Settings (ports to open):
+* SSH: port 22 if not already open
+* HTTP (80) and HTTPS (443) for the website to be publicly available
+* CodaLab Ports: 5672,15672,5671,15671,5555 for rabbitmq and flower
