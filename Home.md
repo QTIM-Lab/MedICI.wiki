@@ -31,7 +31,7 @@ Checklist for storage:
 Once you ssh into the vm you can clone the repo right in your home directory, but I like to put it in a folder called 'src'. This is because I may put other apps on this VM and want them all here. It shouldn't really matter.
 ```
 mkdir src; cd src;
-git clone https://github.com/QTIM-Lab/codalab-competitions.git
+git clone clone https://github.com/QTIM-Lab/MedICI.git
 ```
 
 I set this up so that our project (the one you clone from) is repo that has git [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). So in order to access the code we have to pull the sbmodules post ```git clone```.
