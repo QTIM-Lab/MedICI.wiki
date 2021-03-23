@@ -1,0 +1,14 @@
+# Welcome to the MedICI wiki!
+
+This is based on [CodaLab](https://github.com/codalab/codalab-competitions) heavily so make sure to check out their [wiki](https://github.com/codalab/codalab-competitions/wiki) which has a ton of useful info on how to use that part of the platform. This wiki will serve as the go to resource for setting this up from an Azure perspective and integrating certain hacks like docker submissions. 
+
+## Getting Started
+
+### VM deploy
+First go to Azure and deploy a VM. I use ubuntu 18 LTS and from there a 8GB environment but a 4GB will do. I may add on other software as time goes on and want to make sure there is room for those pieces.
+
+### Storage Deploy
+We need a storage account to work with and for the app to write data to.
+
+Checklist for storage:  
+* CORS
