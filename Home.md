@@ -11,4 +11,9 @@ First go to Azure and deploy a VM. I use ubuntu 18 LTS and from there a 8GB envi
 We need a storage account to work with and for the app to write data to.
 
 Checklist for storage:  
-* CORS
+* CORS settings:  
+    - Allowed Origins: *
+    - Allowed Methods: (I select all) "DELETE|GET|HEAD|MERGE|POST|OPTIONS|PUT|PATCH"
+    - Allowed Headers: *
+    - Exposed Headers: *
+    - Max Age: 200
