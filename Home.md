@@ -7,6 +7,10 @@ This is based on [CodaLab](https://github.com/codalab/codalab-competitions) heav
 ### VM deploy
 First go to Azure and deploy a VM. I use ubuntu 18 LTS and from there a 8GB environment but a 4GB will do. I may add on other software as time goes on and want to make sure there is room for those pieces.
 
+Be sure to configure the DNS:
+Under the VM settings in Azure there should be a "DNS name" under the "Overview" blade on the left. If you edit that you can set the DNS name and we will need that later on.
+
+
 ### Storage Deploy
 We need a storage account to work with and for the app to write data to.
 
@@ -40,4 +44,12 @@ I set this up so that our project (the one you clone from) is repo that has git 
 git submodule init
 git submodule update
 ```
+
+Now we need to copy the .env_sample file to .env and add our data:
+```
+cp .env_sample .env
+```
+
+Change these sections:
+
 
