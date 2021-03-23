@@ -26,3 +26,11 @@ Checklist for storage:
 * SSH: port 22 if not already open
 * HTTP (80) and HTTPS (443) for the website to be publicly available
 * CodaLab Ports: 5672,15672,5671,15671,5555 for rabbitmq and flower
+
+### Git Clone Code:
+Once you ssh into the vm you can clone the repo right in your home directory, but I like to put it in a folder called 'src'. This is because I may put other apps on this VM and want them all here. It shouldn't really matter.
+```
+mkdir src
+git clone https://github.com/QTIM-Lab/codalab-competitions.git
+```
+
