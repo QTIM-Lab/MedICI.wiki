@@ -36,3 +36,8 @@ git clone clone https://github.com/QTIM-Lab/MedICI.git
 
 I set this up so that our project (the one you clone from) is repo that has git [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules). So in order to access the code we have to pull the sbmodules post ```git clone```.
 
+```
+git submodule init
+git submodule update
+```
+
