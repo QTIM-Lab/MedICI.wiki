@@ -17,3 +17,7 @@ Checklist for storage:
     - Allowed Headers: *
     - Exposed Headers: *
     - Max Age: 200
+
+* Containers (create them):
+    - public: With access setting "Blob"
+    - bundles: With access setting "Private"
