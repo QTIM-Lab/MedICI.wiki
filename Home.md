@@ -171,7 +171,10 @@ Use codalab/helpers/create_acr_repo.sh to create a container registry in azure u
 cd codalab/helpers/;
 ./create_acr_repo.sh;
 ```
-Once the registry is created...
+Once the registry is created we need to make a temp directory in /tmp/codalab/docker_images. As users upload the necessary files for their docker submission, those files will be copied here and used to build the docker image on site.
+```
+mkdir /tmp/codalab/docker_images
+```
 
 ## Template Competition
 Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bundles/tree/main/Template) and use create_comp_bundle.sh to create necessary *.zip files needed to make "Template_Competition_Bundle_2020.zip". Once created, upload it via the "My Competitions" link at the top of the page and then go to "competitions I'm Running" and select "Create Competition". Finally upload the *.zip by clicking "Upload definition...".
@@ -179,4 +182,3 @@ Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bun
 ### Data Submission
 
 ### Docker Submissions
- 
