@@ -175,6 +175,7 @@ Once the registry is created we need to make a temp directory in /tmp/codalab/do
 ```
 mkdir /tmp/codalab/docker_images
 ```
+> May require sudo rights.
 
 ## Template Competition
 Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bundles/tree/main/Template) and use create_comp_bundle.sh to create necessary *.zip files needed to make "Template_Competition_Bundle_2020.zip". Once created, upload it via the "My Competitions" link at the top of the page and then go to "competitions I'm Running" and select "Create Competition". Finally upload the *.zip by clicking "Upload definition...".
