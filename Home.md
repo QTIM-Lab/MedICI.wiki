@@ -31,6 +31,52 @@ Checklist for storage:
 * HTTP (80) and HTTPS (443) for the website to be publicly available
 * CodaLab Ports: 5672,15672,5671,15671,5555 for rabbitmq and flower
 
+### install docker and docker-compose
+Use the official [docs](https://docs.docker.com/engine/install/ubuntu/) to be up to date, but as of March 23, 2021 this works:
+```
+# [1] install docker
+# Update the apt package index and install packages to allow apt to use a repository over HTTPS:
+echo "[1] Install docker";
+sudo apt-get remove docker docker-engine docker.io containerd runc -y;
+sudo apt-get update -y;
+sudo apt-get install \
+  apt-transport-https \
+  ca-certificates \
+  curl \
+  gnupg-agent \
+  software-properties-common -y;
+
+# Add Docker’s official GPG key:
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+# Use the following command to set up the stable repository
+sudo add-apt-repository \
+ "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+ $(lsb_release -cs) \
+ stable"
+
+# Install Docker Engine
+sudo apt-get update -y;
+sudo apt-get install docker-ce docker-ce-cli containerd.io -y;
+
+# Verify that Docker Engine is installed correctly by running the hello-world image.
+sudo docker run hello-world
+
+# Add user to docker group
+sudo usermod -aG docker $USER
+
+
+# [2] Install Docker Compose
+echo "[2] Install Docker Compose";
+sudo curl -L "https://github.com/docker/compose/releases/download/1.25.5/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+
+# Now change the permissions in /usr/local/bin/docker-compose to use docker-compose:
+sudo chmod +x /usr/local/bin/docker-compose
+echo "try docker-compose in the terminal to check if installed"
+echo "While you've been added to docker group, you need to sign out and back in for changes to take effect."
+
+```
+
 ### Git Clone Code:
 Once you ssh into the vm you can clone the repo right in your home directory, but I like to put it in a folder called 'src'. This is because I may put other apps on this VM and want them all here. It shouldn't really matter.
 ```
