@@ -50,6 +50,20 @@ Now we need to copy the .env_sample file to .env and add our data:
 cp .env_sample .env
 ```
 
-Change these sections:
+Change these sections:  
+* "# Uncomment to use AWS" and comment everything out.
+* "# Uncomment to use Azure" uncomment this section and make sure it looks as follows:
 
+```
+# Uncomment to use Azure
+DEFAULT_FILE_STORAGE=codalab.azure_storage.AzureStorage
+AZURE_ACCOUNT_NAME=
+AZURE_ACCOUNT_KEY=
+AZURE_CONTAINER=public
+# Only set these if bundle storage key is different from normal account keys
+# BUNDLE_AZURE_ACCOUNT_NAME=
+# BUNDLE_AZURE_ACCOUNT_KEY=
+BUNDLE_AZURE_CONTAINER=bundles
+```
+> Edit AZURE_ACCOUNT_NAME and AZURE_ACCOUNT_KEY from your storage account settings under the "Access Keys" blade.
 
