@@ -134,4 +134,10 @@ We use sendgrid and it works great!
 
 > Note as of Q4 2020 I believe sendgrid only allows auth via the [apikey](https://sendgrid.com/docs/for-developers/sending-email/upgrade-your-authentication-method-to-api-keys/).
 
+### Launch
+```
+cd ~/src/MedICI/codalab;
+docker-compose up -d
+```
 
+> This will take approx. 15 min give or take.
