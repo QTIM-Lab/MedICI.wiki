@@ -183,3 +183,23 @@ Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bun
 ### Data Submission
 
 ### Docker Submissions
+
+Will need (maybe not actually...):
+[Nvidia-docker](https://github.com/codalab/competitions-v1-compute-worker/tree/162-nvidia-worker)
+
+If you want to run using .env configuration:
+Edit .env_sample and save it as .env in nvidia-worker adjacent to codalab under MedICI.
+
+Make sure the temp directory you select is created and pass it in this command
+
+nvidia-docker run \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v /var/lib/nvidia-docker/nvidia-docker.sock:/var/lib/nvidia-docker/nvidia-docker.sock \
+    -v /tmp/codalab:/tmp/codalab \
+    -d \
+    --name compute_worker \
+    --env-file .env \
+    --restart unless-stopped \
+    --log-opt max-size=50m \
+    --log-opt max-file=3 \
+    codalab/competitions-v1-nvidia-worker:latest
