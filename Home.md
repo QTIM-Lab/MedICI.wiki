@@ -45,6 +45,7 @@ git submodule init
 git submodule update
 ```
 
+### ENVIRONMENT variables
 Now we need to copy the .env_sample file to .env and add our data:
 ```
 cp .env_sample .env
@@ -66,4 +67,25 @@ AZURE_CONTAINER=public
 BUNDLE_AZURE_CONTAINER=bundles
 ```
 > Edit AZURE_ACCOUNT_NAME and AZURE_ACCOUNT_KEY from your storage account settings under the "Access Keys" blade.
+
+Edit CODALAB_SITE_DOMAIN=<DNS you made earlier>.
+> "localhost" is fine for local development.
+
+Now it's not in the file by default but in order for email to work you have to add some environment variables. Add this section to the bottom of .env:
+
+```
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'smtp.sendgrid.net'
+EMAIL_HOST_USER = '<insert username>'
+EMAIL_HOST_PASSWORD = '<insert password>'
+EMAIL_PORT = 587
+EMAIL_USE_TLS = True
+DEFAULT_FROM_EMAIL = 'info@codalab.org'
+SERVER_EMAIL = 'info@codalab.org'
+```
+
+We use sendgrid and it works great!
+
+> Note as of Q4 2020 I believe sendgrid only allows auth via the [apikey](https://sendgrid.com/docs/for-developers/sending-email/upgrade-your-authentication-method-to-api-keys/).
+
 
