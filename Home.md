@@ -149,7 +149,13 @@ docker-compose up -d
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 ```
 
-### Add Azure Credentials for ACR and Service Principal
+the login:
+```
+az login
+```
+
+### Azure Container Registry (Optional for private registries)
+Add Azure Credentials and Names for ACR and Service Principal:
 file .env:
 ```
 # More Azure Credentials
@@ -160,6 +166,12 @@ file .env:
 #CONTAINER_REGISTRY_RESOURCE_GROUP=
 #AZURE_CONTAINER_REGISTRY=
 ```
+Use codalab/helpers/create_acr_repo.sh to create a container registry in azure under your resource group:
+```
+cd codalab/helpers/;
+./create_acr_repo.sh;
+```
+Once the registry is created...
 
 ## Template Competition
 Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bundles/tree/main/Template) and use create_comp_bundle.sh to create necessary *.zip files needed to make "Template_Competition_Bundle_2020.zip". Once created, upload it via the "My Competitions" link at the top of the page and then go to "competitions I'm Running" and select "Create Competition". Finally upload the *.zip by clicking "Upload definition...".
