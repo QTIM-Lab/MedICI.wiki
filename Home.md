@@ -149,6 +149,18 @@ docker-compose up -d
 curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 ```
 
+### Add Azure Credentials for ACR and Service Principal
+file .env:
+```
+# More Azure Credentials
+#AZURE_TENANT_ID=
+#AZURE_CLIENT_ID=
+#AZURE_CLIENT_SECRET=
+#AZURE_SUBSCRIPTION_ID=
+#CONTAINER_REGISTRY_RESOURCE_GROUP=
+#AZURE_CONTAINER_REGISTRY=
+```
+
 ## Template Competition
 Go to this [template challenge](https://github.com/QTIM-Lab/MedICI-Challenge-Bundles/tree/main/Template) and use create_comp_bundle.sh to create necessary *.zip files needed to make "Template_Competition_Bundle_2020.zip". Once created, upload it via the "My Competitions" link at the top of the page and then go to "competitions I'm Running" and select "Create Competition". Finally upload the *.zip by clicking "Upload definition...".
 
